@@ -1,49 +1,72 @@
-# Jupiter Toys -- Cypress Automation Project
+# Jupiter Toys – Cypress Automation Project
 
 ## Project overview
+Automated functional testing of the Jupiter Toys shopping website using Cypress with Mocha-style test structure and Chai assertions.
 
-UI automation tests for the Jupiter Toys website using Cypress.
-
-**Application under test:**
-https://jupiter.cloud.planittesting.com/#/shop
+**Application:** https://jupiter.cloud.planittesting.com/#/shop
 
 ## Technology stack
+- Cypress 16.5.1
+- JavaScript
+- Mocha-style `describe()` and `it()` test structure
+- Chai assertions (included with Cypress)
+- Node.js 22.17.0
+- Chrome 159
 
--   Cypress 16.5.1
--   Node.js 22.17.0
--   Chrome 159 (headless)
--   Ubuntu Linux
--   JavaScript
--   JSON fixture for checkout data
+## Assignment coverage
 
-## Test coverage
+| Assignment requirement | Coverage |
+|---|---|
+| Header functionality – navigation and header names | Covered |
+| Add to cart – add more than one item, verify selected items and cart count | Covered |
+| Remove functionality – remove items from cart | Covered |
+| Empty cart option | Covered |
+| Checkout – validation messages | Covered |
+| Checkout – delivery details read from JSON fixture | Covered |
+| Checkout – verify successful purchase | Covered |
 
-  ------------------------------------------------------------------------
-  Test area             Coverage                                Test count
-  --------------------- --------------------- ----------------------------
-  Website launch        Verify website launch                            1
+## Test specifications
 
-  Header navigation     Header labels; Home,                             4
-                        Shop and Contact      
-                        navigation            
+| Spec file | Tests |
+|---|---:|
+| `browser.cy.js` | 1 |
+| `header.cy.js` | 4 |
+| `addToCart.cy.js` | 1 |
+| `removeCart.cy.js` | 1 |
+| `emptyCart.cy.js` | 1 |
+| `checkout.cy.js` | 2 |
+| **Total** | **10** |
 
-  Add to cart           Add multiple products                            1
+## Latest test execution result
+- Spec files: 6
+- Tests: 10
+- Passed: 10
+- Failed: 0
+- Pending/skipped: 0
+- Pass rate: 100%
+- Browser: Chrome 159 (headless)
+- Cypress: 16.5.1
+- Node.js: 22.17.0
+- Duration: approximately 26 seconds
 
-  Remove from cart      Remove selected                                  1
-                        product               
+Run all tests:
 
-  Empty cart            Empty cart                                       1
-                        verification          
+```bash
+npx cypress run --browser chrome
+```
 
-  Checkout              Complete checkout                                1
-                        using JSON fixture    
+Run only checkout tests:
 
-  **Total**                                                          **9**
-  ------------------------------------------------------------------------
+```bash
+npx cypress run --spec "cypress/e2e/checkout.cy.js" --browser chrome
+```
+
+## JSON fixture
+Checkout delivery and payment test data is stored in `cypress/fixtures/customer.json` and loaded using `cy.fixture('customer')`.
 
 ## Project structure
 
-``` text
+```text
 JupiterToys_Cypress_New/
 ├── cypress/
 │   ├── e2e/
@@ -55,75 +78,20 @@ JupiterToys_Cypress_New/
 │   │   └── removeCart.cy.js
 │   ├── fixtures/
 │   │   └── customer.json
-│   ├── screenshots/
-│   └── videos/
+│   ├── support/
+│   ├── videos/
+│   └── screenshots/
 ├── backup/
 │   └── inspection/
-│       ├── inspectCheckout.cy.js
-│       └── inspectShop.cy.js
 ├── cypress.config.js
 ├── package.json
-└── README.md
+├── package-lock.json
+├── README.md
+└── JupiterToys_Cypress_Test_Execution_Report.docx
 ```
-
-## Prerequisites
-
-Install Node.js and npm. Verify:
-
-``` bash
-node --version
-npm --version
-```
-
-Install dependencies from the project root:
-
-``` bash
-npm install
-```
-
-## Run tests
-
-Open Cypress:
-
-``` bash
-npx cypress open
-```
-
-Run all specs in Chrome:
-
-``` bash
-npx cypress run --browser chrome
-```
-
-Run only checkout:
-
-``` bash
-npx cypress run --browser chrome --spec "cypress/e2e/checkout.cy.js"
-```
-
-## Test data
-
-Checkout data is stored in `cypress/fixtures/customer.json` and loaded
-with `cy.fixture('customer')`. Use synthetic test data only; do not
-store real customer or payment information.
-
-## Execution evidence
-
--   Cypress videos: `cypress/videos/`
--   Failure screenshots: `cypress/screenshots/`
-
-## Latest execution result
-
-Based on the final supplied run: - Spec files: 6 - Tests passed: 9 -
-Tests failed: 0 - Pending / skipped: 0 - Reported duration:
-approximately 17 seconds - Result: **9/9 passed (100%)**
 
 ## Notes
-
-The main test interactions use text, attributes and form `name`
-selectors rather than fixed application element IDs. Inspection-only
-specs were moved outside `cypress/e2e` and are excluded from the final
-functional regression run.
-
-Re-run the complete suite after any changes to tests, fixtures,
-configuration or application behaviour.
+- Selectors avoid valid application IDs, as required by the assignment.
+- Cypress provides browser automation and uses Mocha-style test definitions.
+- `node_modules/` is excluded from version control and the submission ZIP; install dependencies with `npm install`.
+- Cypress execution videos are retained as evidence.
