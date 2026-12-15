@@ -1,0 +1,33 @@
+{
+  "index": 1,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$12.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 2,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$10.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 3,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$10.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 4,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$9.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 5,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$14.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 6,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$10.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 7,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$14.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}{
+  "index": 8,
+  "buyLink": "<a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a>",
+  "parentHTML": "<p><span class=\"product-price ng-binding\">$9.99</span> <a class=\"btn btn-success\" ng-click=\"add(item)\" href=\"\">Buy</a></p>"
+}

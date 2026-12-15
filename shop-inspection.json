@@ -1,0 +1,84 @@
+{
+  "pageText": "Jupiter Toys\n          \n            \n              Home\n              Shop\n              Contact\n            \n            \n                    Login\n                    \n Logout\n\n                \n              Cart (0)\n            \n          \n        \n      \n    \n        \n\t    \n\t\t\t\n\t\t\t\t\n\t\t\t\t\tTeddy Bear\n\t\t\t\t\t\n\t\t\t\t\t$12.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tStuffed Frog\n\t\t\t\t\t\n\t\t\t\t\t$10.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tHandmade Doll\n\t\t\t\t\t\n\t\t\t\t\t$10.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tFluffy Bunny\n\t\t\t\t\t\n\t\t\t\t\t$9.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tSmiley Bear\n\t\t\t\t\t\n\t\t\t\t\t$14.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tFunny Cow\n\t\t\t\t\t\n\t\t\t\t\t$10.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tValentine Bear\n\t\t\t\t\t\n\t\t\t\t\t$14.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\t\tSmiley Face\n\t\t\t\t\t\n\t\t\t\t\t$9.99 Buy\n\t\t\t\t\n\t\t\t\n\t\t\n\n\n        \n\n      \n        © Jupiter Toys 2026\n      \n        \n        \n        window.jQuery || document.write('<script src=\"scripts/vendor/jquery.min.js\"><\\/script>')\n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n        \n\n        \n        \n            var _gaq=[['_setAccount','UA-XXXXX-X'],['_trackPageview']];\n            (function(d,t){var g=d.createElement(t),s=d.getElementsByTagName(t)[0];\n            g.src=('https:'==location.protocol?'//ssl':'//www')+'.google-analytics.com/ga.js';\n            s.parentNode.insertBefore(g,s)}(document,'script'));",
+  "headings": [
+    "Teddy Bear",
+    "Stuffed Frog",
+    "Handmade Doll",
+    "Fluffy Bunny",
+    "Smiley Bear",
+    "Funny Cow",
+    "Valentine Bear",
+    "Smiley Face"
+  ],
+  "buttons": [],
+  "links": [
+    {
+      "text": "",
+      "href": ""
+    },
+    {
+      "text": "Jupiter Toys",
+      "href": "#"
+    },
+    {
+      "text": "Home",
+      "href": "#/home"
+    },
+    {
+      "text": "Shop",
+      "href": "#/shop"
+    },
+    {
+      "text": "Contact",
+      "href": "#/contact"
+    },
+    {
+      "text": "Login",
+      "href": ""
+    },
+    {
+      "text": "",
+      "href": "#/user"
+    },
+    {
+      "text": "Logout",
+      "href": ""
+    },
+    {
+      "text": "Cart (0)",
+      "href": "#/cart"
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    },
+    {
+      "text": "Buy",
+      "href": ""
+    }
+  ]
+}
